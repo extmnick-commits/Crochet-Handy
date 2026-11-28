@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T19:30:14.733Z",
+  "generatedAt": "2026-11-28T18:16:28.369Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -12955,6 +12955,153 @@
       ],
       "bookmarks": [],
       "summary": "Create a charming pink and white crochet granny square blanket featuring delicate ivory flower motifs and vibrant pink stitches."
+    },
+    {
+      "id": "pattern-linked-dc-chunky-unisex-slippers-make-any-size-u",
+      "title": "LINKED DC CHUNKY UNISEX SLIPPERS, make any size, use any yarn",
+      "creator": "Hectanooga1",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gDdhfXmQYkE",
+      "videoId": "gDdhfXmQYkE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gDdhfXmQYkE/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "worsted",
+      "hookSize": "9 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 20,
+      "tags": [
+        "socks",
+        "slippers",
+        "wearables",
+        "unisex",
+        "chunky",
+        "linked dc",
+        "easy",
+        "valentines"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-introduction-and-materia",
+          "label": "Introduction and materials",
+          "seconds": 0
+        },
+        {
+          "id": "bm-39-crocheting-the-foundatio",
+          "label": "Crocheting the foundation",
+          "seconds": 39
+        },
+        {
+          "id": "bm-177-working-the-repeat-rows",
+          "label": "Working the repeat rows",
+          "seconds": 177
+        },
+        {
+          "id": "bm-325-closing-the-heel",
+          "label": "Closing the heel",
+          "seconds": 325
+        },
+        {
+          "id": "bm-364-gathering-the-toe",
+          "label": "Gathering the toe",
+          "seconds": 364
+        },
+        {
+          "id": "bm-403-sewing-the-top",
+          "label": "Sewing the top",
+          "seconds": 403
+        },
+        {
+          "id": "bm-468-final-touches-and-conclu",
+          "label": "Final touches and conclusion",
+          "seconds": 468
+        }
+      ],
+      "summary": "Make quick, cozy unisex slippers for the whole family using a simple square rectangle technique with chunky yarn."
+    },
+    {
+      "id": "pattern-don-t-miss-this-beautiful-crochet-flower-granny-",
+      "title": "DON’T MISS THIS! 😍 Beautiful Crochet Flower Granny Square | Easy Square Motif Tutorial #crochet",
+      "creator": "Crochet Magic Studio",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mhBpE_-sUuE",
+      "videoId": "mhBpE_-sUuE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mhBpE_-sUuE/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "dk",
+      "hookSize": "4 mm",
+      "totalRows": 6,
+      "stitchesPerRow": 24,
+      "tags": [
+        "granny-squares",
+        "granny square",
+        "flower",
+        "motif",
+        "blanket",
+        "bag",
+        "openwork",
+        "textured"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-beautiful-crochet-flower",
+          "label": "Beautiful Crochet Flower Square Preview 🌸",
+          "seconds": 0
+        },
+        {
+          "id": "bm-25-yarn-and-crochet-materia",
+          "label": "Yarn and Crochet Materials",
+          "seconds": 25
+        },
+        {
+          "id": "bm-55-starting-the-flower-cent",
+          "label": "Starting the Flower Center",
+          "seconds": 55
+        },
+        {
+          "id": "bm-110-creating-the-colorful-fl",
+          "label": "Creating the Colorful Flower Motif",
+          "seconds": 110
+        },
+        {
+          "id": "bm-180-adding-the-green-petal-d",
+          "label": "Adding the Green Petal Details",
+          "seconds": 180
+        },
+        {
+          "id": "bm-250-working-the-white-decora",
+          "label": "Working the White Decorative Stitches",
+          "seconds": 250
+        },
+        {
+          "id": "bm-320-building-the-square-shap",
+          "label": "Building the Square Shape",
+          "seconds": 320
+        },
+        {
+          "id": "bm-390-creating-the-openwork-bo",
+          "label": "Creating the Openwork Border",
+          "seconds": 390
+        },
+        {
+          "id": "bm-460-repeating-the-crochet-pa",
+          "label": "Repeating the Crochet Pattern",
+          "seconds": 460
+        },
+        {
+          "id": "bm-530-finishing-the-square-edg",
+          "label": "Finishing the Square Edges",
+          "seconds": 530
+        },
+        {
+          "id": "bm-590-final-details-and-croche",
+          "label": "Final Details and Crochet Tips",
+          "seconds": 590
+        },
+        {
+          "id": "bm-630-finished-crochet-flower-",
+          "label": "Finished Crochet Flower Granny Square Reveal 😍",
+          "seconds": 630
+        }
+      ],
+      "summary": "Create a stunning turquoise flower granny square with textured stitches and an elegant openwork border."
     }
   ]
 }
