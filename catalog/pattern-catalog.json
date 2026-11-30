@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T18:43:59.342Z",
+  "generatedAt": "2026-11-30T23:26:01.414Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -13375,6 +13375,163 @@
         }
       ],
       "summary": "Stitch a gorgeous shell stitch baby blanket with built-in scalloped edges and no separate border."
+    },
+    {
+      "id": "pattern-wow-this-crochet-bag-stitch-is-so-beautiful-easy",
+      "title": "WOW! 😍 This Crochet Bag Stitch Is So Beautiful! Easy Crochet Bag Tutorial",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=I3e3x14hiek",
+      "videoId": "I3e3x14hiek",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I3e3x14hiek/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "dk",
+      "hookSize": "4.0 mm",
+      "totalRows": 40,
+      "stitchesPerRow": 50,
+      "tags": [
+        "bags",
+        "bag",
+        "crochet bag",
+        "openwork",
+        "fan stitch",
+        "summer",
+        "accessories",
+        "crochet tutorial"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-beautiful-crochet-bag-pr",
+          "label": "Beautiful Crochet Bag Preview 💚",
+          "seconds": 0
+        },
+        {
+          "id": "bm-20-yarn-and-materials",
+          "label": "Yarn and Materials",
+          "seconds": 20
+        },
+        {
+          "id": "bm-45-starting-the-crochet-pat",
+          "label": "Starting the Crochet Pattern",
+          "seconds": 45
+        },
+        {
+          "id": "bm-85-creating-the-first-fan-s",
+          "label": "Creating the First Fan Stitches",
+          "seconds": 85
+        },
+        {
+          "id": "bm-135-repeating-the-openwork-p",
+          "label": "Repeating the Openwork Pattern",
+          "seconds": 135
+        },
+        {
+          "id": "bm-190-building-the-crochet-bag",
+          "label": "Building the Crochet Bag Panel",
+          "seconds": 190
+        },
+        {
+          "id": "bm-250-continuing-the-beautiful",
+          "label": "Continuing the Beautiful Stitch",
+          "seconds": 250
+        },
+        {
+          "id": "bm-305-completing-the-bag-desig",
+          "label": "Completing the Bag Design",
+          "seconds": 305
+        },
+        {
+          "id": "bm-360-finished-crochet-bag-det",
+          "label": "Finished Crochet Bag Details",
+          "seconds": 360
+        },
+        {
+          "id": "bm-395-final-look-at-this-gorge",
+          "label": "Final Look at This Gorgeous Crochet Bag ✨",
+          "seconds": 395
+        }
+      ],
+      "summary": "Create a stunning mint green crochet bag featuring a gorgeous openwork fan stitch pattern and delicate shell-like textures."
+    },
+    {
+      "id": "pattern-crochet-granny-square-mobile-phone-pouch-diy-pho",
+      "title": "Crochet Granny Square Mobile Phone Pouch | DIY Phone Bag Tutorial",
+      "creator": "Knotty Threadz",
+      "youtubeUrl": "https://www.youtube.com/watch?v=whxhuo7fFbc",
+      "videoId": "whxhuo7fFbc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/whxhuo7fFbc/maxresdefault.jpg",
+      "difficulty": "beginner",
+      "yarnWeight": "worsted",
+      "hookSize": "5.0 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 24,
+      "tags": [
+        "bag",
+        "granny square",
+        "phone pouch",
+        "beginner",
+        "accessories",
+        "diy",
+        "valentines",
+        "granny-squares"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-project-introduction",
+          "label": "Project introduction",
+          "seconds": 0
+        },
+        {
+          "id": "bm-47-stitching-the-squares",
+          "label": "Stitching the squares",
+          "seconds": 47
+        },
+        {
+          "id": "bm-220-increasing-pouch-length",
+          "label": "Increasing pouch length",
+          "seconds": 220
+        },
+        {
+          "id": "bm-486-finishing-the-pouch-edge",
+          "label": "Finishing the pouch edge",
+          "seconds": 486
+        },
+        {
+          "id": "bm-542-creating-the-sling-strap",
+          "label": "Creating the sling strap",
+          "seconds": 542
+        },
+        {
+          "id": "bm-680-final-assembly-and-wrap-",
+          "label": "Final assembly and wrap-up",
+          "seconds": 680
+        }
+      ],
+      "summary": "Turn a classic granny square into a stylish, practical, and cute handmade mobile phone pouch for everyday use."
+    },
+    {
+      "id": "pattern-crochet-handmade-top-blouse-latest-new-design-20",
+      "title": "Crochet Handmade Top Blouse Latest New Design 2026",
+      "creator": "Sweet Craft Crochet Ideas",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PBV7yDYEplg",
+      "videoId": "PBV7yDYEplg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PBV7yDYEplg/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "fingering",
+      "hookSize": "3.5 mm",
+      "totalRows": 80,
+      "stitchesPerRow": 120,
+      "tags": [
+        "wearables",
+        "top",
+        "blouse",
+        "fashion",
+        "crochet design",
+        "handmade",
+        "valentines",
+        "ch"
+      ],
+      "bookmarks": [],
+      "summary": "Craft a trendy, elegant handmade crochet top blouse designed for modern ladies' fashion and creative outfit inspiration."
     }
   ]
 }
