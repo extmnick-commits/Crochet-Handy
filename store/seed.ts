@@ -15280,6 +15280,48 @@ export const SEED_PATTERNS: SeedPattern[] = [
       { id: 'bm-1055-weaving-in-loose-ends', label: 'Weaving in Loose Ends', seconds: 1055 },
     ],
   },
+  {
+    id: 'pattern-easy-crochet-bag-strap-tutorial-beautiful-strong',
+    videoId: '28EC1ShCG_4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=28EC1ShCG_4',
+    thumbnailUrl: 'https://i.ytimg.com/vi/28EC1ShCG_4/maxresdefault.jpg',
+    title: 'Easy Crochet Bag Strap Tutorial | Beautiful & Strong Strap for a Bag',
+    author: 'ViVi Berry Crochet',
+    difficulty: 'easy',
+    estimatedTimeMinutes: 60,
+    description: 'Learn how to crochet a durable and stylish bag strap using basic stitches and two colors of acrylic yarn. This tutorial guides you through the process step by step, resulting in a strong strap perfect for your handmade bags, totes, and slings.',
+    summary: 'Create a beautiful, sturdy crochet bag strap with this step-by-step tutorial using two colors of acrylic yarn.',
+    materials: [
+      { name: 'Acrylic Yarn', weight: 'dk', yardage: '50' },
+    ],
+    tools: [
+      { type: 'Crochet Hook', size: '3.0 mm' },
+      { type: 'Scissors', size: 'standard' },
+      { type: 'Yarn Needle', size: 'standard' },
+      { type: 'Stitch Marker', size: 'standard' },
+    ],
+    keyStitches: [
+      'ch',
+      'sl st',
+      'sc',
+      'dc',
+    ],
+    yarnWeight: 'dk',
+    hookSize: '3.0 mm',
+    totalRows: 20,
+    stitchesPerRow: 10,
+    tags: [
+      'bags',
+      'bag',
+      'crochetbag',
+      'crochetbagstrap',
+      'crochettotebag',
+      'slingbagcrochet',
+      'accessories',
+      'ch',
+    ],
+    bookmarks: [],
+  },
 ];
 // <seed-patterns-end>
 
