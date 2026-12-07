@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T18:45:33.364Z",
+  "generatedAt": "2026-12-07T23:51:04.735Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -14412,6 +14412,56 @@
         }
       ],
       "summary": "Turn a simple lid into a beautiful, textured two-color handmade crochet storage basket."
+    },
+    {
+      "id": "pattern-this-3d-flower-crochet-bag-is-so-beautiful-easy-",
+      "title": "This 3D Flower Crochet Bag Is So Beautiful! 🌸 Easy Granny Square Bag Tutorial #crochet",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tjABi7tqm2k",
+      "videoId": "tjABi7tqm2k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tjABi7tqm2k/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "worsted",
+      "hookSize": "5.0 mm",
+      "totalRows": 25,
+      "stitchesPerRow": 30,
+      "tags": [
+        "bags",
+        "bag",
+        "granny square",
+        "puff stitch",
+        "floral",
+        "accessories",
+        "crochet bag",
+        "valentines"
+      ],
+      "bookmarks": [],
+      "summary": "Create a stunning handmade tote with 3D raised flower motifs and a textured granny square design."
+    },
+    {
+      "id": "pattern-hC-TVVFherc",
+      "title": "50+ ✨ BEAUTIFUL CROCHET HOME DECOR IDEAS | STYLISH TABLE RUNNERS, MATS & LACES | NEW COLLECTION 2026",
+      "creator": "The Cozy Stitch",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hC-TVVFherc",
+      "videoId": "hC-TVVFherc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hC-TVVFherc/maxresdefault.jpg",
+      "difficulty": "advanced",
+      "yarnWeight": "fingering",
+      "hookSize": "2.0 mm",
+      "totalRows": 50,
+      "stitchesPerRow": 100,
+      "tags": [
+        "home-decor",
+        "lace",
+        "home decor",
+        "table runner",
+        "table topper",
+        "shell stitch",
+        "vintage",
+        "winter"
+      ],
+      "bookmarks": [],
+      "summary": "Explore a collection of elegant crochet table runners, delicate lace patterns, and decorative table toppers."
     }
   ]
 }
