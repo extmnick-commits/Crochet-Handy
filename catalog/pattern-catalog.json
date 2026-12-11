@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:56:24.399Z",
+  "generatedAt": "2026-12-11T03:31:05.329Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -14845,6 +14845,118 @@
       ],
       "bookmarks": [],
       "summary": "Add a cozy, festive touch to your table with this easy and charming crochet snowflake coaster."
+    },
+    {
+      "id": "pattern-easy-crochet-christmas-coasters-perfect-handmade",
+      "title": "Easy Crochet Christmas Coasters 🎄 | Perfect Handmade Christmas Decor",
+      "creator": "Poplar Crochet",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gMWIg5SZ7sg",
+      "videoId": "gMWIg5SZ7sg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gMWIg5SZ7sg/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "dk",
+      "hookSize": "2.5 mm",
+      "totalRows": 5,
+      "stitchesPerRow": 30,
+      "tags": [
+        "christmas",
+        "christmas coasters",
+        "coasters",
+        "home decor",
+        "double crochet",
+        "beginner friendly",
+        "winter",
+        "wearables"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-intro",
+          "label": "Intro",
+          "seconds": 0
+        },
+        {
+          "id": "bm-20-round-1-chain-3-work-15-",
+          "label": "Round 1: Chain 3, work 15 double crochet stitche",
+          "seconds": 20
+        },
+        {
+          "id": "bm-304-finishing",
+          "label": "Finishing:",
+          "seconds": 304
+        }
+      ],
+      "summary": "Create festive crochet Christmas wreath coasters with a cute bow and felt backing. Perfect for holiday decor or thoughtful handmade gifts."
+    },
+    {
+      "id": "pattern-easy-crochet-christmas-coaster-crochet-coaster-t",
+      "title": "easy crochet christmas coaster 🎄 crochet coaster tutorial for beginners",
+      "creator": "chibichimi",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RHBV1ZsvZmg",
+      "videoId": "RHBV1ZsvZmg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RHBV1ZsvZmg/maxresdefault.jpg",
+      "difficulty": "beginner",
+      "yarnWeight": "dk",
+      "hookSize": "3.5 mm",
+      "totalRows": 4,
+      "stitchesPerRow": 24,
+      "tags": [
+        "christmas",
+        "christmas coasters",
+        "coasters",
+        "christmas decor",
+        "crochet for beginners",
+        "double crochet",
+        "magic ring",
+        "chain"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-welcome",
+          "label": "welcome",
+          "seconds": 0
+        },
+        {
+          "id": "bm-22-materials",
+          "label": "materials",
+          "seconds": 22
+        },
+        {
+          "id": "bm-32-how-to-make-magic-ring",
+          "label": "how to make magic ring",
+          "seconds": 32
+        },
+        {
+          "id": "bm-83-round-1",
+          "label": "round 1",
+          "seconds": 83
+        },
+        {
+          "id": "bm-221-round-2",
+          "label": "round 2",
+          "seconds": 221
+        },
+        {
+          "id": "bm-362-round-3",
+          "label": "round 3",
+          "seconds": 362
+        },
+        {
+          "id": "bm-503-round-4",
+          "label": "round 4",
+          "seconds": 503
+        },
+        {
+          "id": "bm-663-making-the-edge",
+          "label": "making the edge",
+          "seconds": 663
+        },
+        {
+          "id": "bm-1149-bye",
+          "label": "bye",
+          "seconds": 1149
+        }
+      ],
+      "summary": "Learn how to crochet an adorable Christmas coaster for beginners with this step-by-step video tutorial. Perfect for cozy holiday table decor."
     }
   ]
 }
