@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:31:05.329Z",
+  "generatedAt": "2026-12-12T03:24:46.093Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -14957,6 +14957,56 @@
         }
       ],
       "summary": "Learn how to crochet an adorable Christmas coaster for beginners with this step-by-step video tutorial. Perfect for cozy holiday table decor."
+    },
+    {
+      "id": "pattern-wow-easy-crochet-basket-with-beautiful-scalloped",
+      "title": "WOW! 😍 Easy Crochet Basket with Beautiful Scalloped Edges | DIY Organizer",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lMQ2g5KH5Tc",
+      "videoId": "lMQ2g5KH5Tc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lMQ2g5KH5Tc/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "bulky",
+      "hookSize": "5.5 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 30,
+      "tags": [
+        "home-decor",
+        "bag",
+        "basket",
+        "home decor",
+        "scalloped edge",
+        "storage",
+        "crochet basket",
+        "organizer"
+      ],
+      "bookmarks": [],
+      "summary": "Make a charming two-color crochet storage basket featuring decorative scalloped edges and a textured body."
+    },
+    {
+      "id": "pattern-crochet-flower-stitch-basket-beautiful-textured-",
+      "title": "Crochet Flower Stitch Basket | Beautiful Textured Storage Basket Tutorial #crochet",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PoyU60Ve6fE",
+      "videoId": "PoyU60Ve6fE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PoyU60Ve6fE/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "bulky",
+      "hookSize": "5.5 mm",
+      "totalRows": 18,
+      "stitchesPerRow": 32,
+      "tags": [
+        "home-decor",
+        "basket",
+        "bag",
+        "flower stitch",
+        "textured crochet",
+        "home decor",
+        "storage",
+        "crochet basket"
+      ],
+      "bookmarks": [],
+      "summary": "Create a stunning textured storage basket using raised flower stitches and an elegant contrasting border."
     }
   ]
 }
