@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T03:24:46.093Z",
+  "generatedAt": "2026-12-13T02:02:19.554Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -15007,6 +15007,92 @@
       ],
       "bookmarks": [],
       "summary": "Create a stunning textured storage basket using raised flower stitches and an elegant contrasting border."
+    },
+    {
+      "id": "pattern-easy-crochet-basket-pattern-beautiful-openwork-s",
+      "title": "Easy Crochet Basket Pattern | Beautiful Openwork Stitch Tutorial #crochet",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F8qRounMNo0",
+      "videoId": "F8qRounMNo0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/F8qRounMNo0/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "bulky",
+      "hookSize": "5.5 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 30,
+      "tags": [
+        "home-decor",
+        "basket",
+        "home decor",
+        "openwork",
+        "dc",
+        "storage",
+        "valentines",
+        "stpatricks"
+      ],
+      "bookmarks": [],
+      "summary": "Create a charming pink crochet basket with an openwork triangular lace stitch and rounded base."
+    },
+    {
+      "id": "pattern-crochet-granny-square-ladies-shawl-design-model-",
+      "title": "Crochet Granny Square Ladies Shawl design model. Crochet Winter Projects Ideas. #crochet #knitting",
+      "creator": "Crochet Zone",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_0StemkIoLU",
+      "videoId": "_0StemkIoLU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_0StemkIoLU/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "dk",
+      "hookSize": "4.0 mm",
+      "totalRows": 40,
+      "stitchesPerRow": 50,
+      "tags": [
+        "wearables",
+        "shawl",
+        "granny square",
+        "winter",
+        "fashion",
+        "valentines",
+        "granny-squares",
+        "ch"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-introduction-to-granny-s",
+          "label": "Introduction to granny shells",
+          "seconds": 0
+        },
+        {
+          "id": "bm-117-creative-design-ideas",
+          "label": "Creative design ideas",
+          "seconds": 117
+        },
+        {
+          "id": "bm-239-practical-construction-t",
+          "label": "Practical construction tips",
+          "seconds": 239
+        },
+        {
+          "id": "bm-350-styling-and-pattern-vari",
+          "label": "Styling and pattern variations",
+          "seconds": 350
+        },
+        {
+          "id": "bm-456-thematic-design-inspirat",
+          "label": "Thematic design inspirations",
+          "seconds": 456
+        },
+        {
+          "id": "bm-576-advanced-color-and-textu",
+          "label": "Advanced color and texture",
+          "seconds": 576
+        },
+        {
+          "id": "bm-671-assembly-and-final-touch",
+          "label": "Assembly and final touches",
+          "seconds": 671
+        }
+      ],
+      "summary": "Design a cozy and stylish ladies shawl using classic granny square motifs and creative color combinations."
     }
   ]
 }
