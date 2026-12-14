@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T02:02:19.554Z",
+  "generatedAt": "2026-12-14T01:57:13.249Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -15093,6 +15093,97 @@
         }
       ],
       "summary": "Design a cozy and stylish ladies shawl using classic granny square motifs and creative color combinations."
+    },
+    {
+      "id": "pattern-red-crochet-mesh-basket-easy-crochet-basket-tuto",
+      "title": "Red Crochet Mesh Basket ❤️ Easy Crochet Basket Tutorial for Home Organization",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fWCTHW0FO90",
+      "videoId": "fWCTHW0FO90",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fWCTHW0FO90/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "bulky",
+      "hookSize": "5.5 mm",
+      "totalRows": 25,
+      "stitchesPerRow": 30,
+      "tags": [
+        "home-decor",
+        "basket",
+        "home decor",
+        "mesh",
+        "storage",
+        "easy crochet",
+        "red",
+        "valentines"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-finished-red-crochet-bas",
+          "label": "Finished Red Crochet Basket Preview",
+          "seconds": 0
+        },
+        {
+          "id": "bm-20-materials-and-yarn-prepa",
+          "label": "Materials and Yarn Preparation",
+          "seconds": 20
+        },
+        {
+          "id": "bm-50-starting-the-basket-base",
+          "label": "Starting the Basket Base",
+          "seconds": 50
+        },
+        {
+          "id": "bm-120-creating-the-open-mesh-p",
+          "label": "Creating the Open Mesh Pattern",
+          "seconds": 120
+        },
+        {
+          "id": "bm-240-building-the-basket-shap",
+          "label": "Building the Basket Shape",
+          "seconds": 240
+        },
+        {
+          "id": "bm-340-working-the-decorative-m",
+          "label": "Working the Decorative Mesh Sections",
+          "seconds": 340
+        },
+        {
+          "id": "bm-420-finishing-touches",
+          "label": "Finishing Touches",
+          "seconds": 420
+        },
+        {
+          "id": "bm-460-final-crochet-basket-rev",
+          "label": "Final Crochet Basket Reveal",
+          "seconds": 460
+        }
+      ],
+      "summary": "Craft a charming red crochet mesh basket with an openwork design for stylish home organization and small essentials."
+    },
+    {
+      "id": "pattern-beautiful-crochet-granny-square-frock-sunflower-",
+      "title": "Beautiful Crochet Granny Square Frock 🌻 | Sunflower Baby Dress | Easy Crochet Tutorial",
+      "creator": "Knitting with bano",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rksQc84c86k",
+      "videoId": "rksQc84c86k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rksQc84c86k/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "dk",
+      "hookSize": "4.0 mm",
+      "totalRows": 40,
+      "stitchesPerRow": 60,
+      "tags": [
+        "wearables",
+        "granny square",
+        "sunflower",
+        "baby dress",
+        "frock",
+        "summer dress",
+        "valentines",
+        "granny-squares"
+      ],
+      "bookmarks": [],
+      "summary": "Create an adorable baby dress featuring sunflower granny squares on the bodice and a light pink flared skirt."
     }
   ]
 }
