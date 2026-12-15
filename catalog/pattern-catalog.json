@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:57:13.249Z",
+  "generatedAt": "2026-12-15T07:42:34.847Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -15184,6 +15184,239 @@
       ],
       "bookmarks": [],
       "summary": "Create an adorable baby dress featuring sunflower granny squares on the bodice and a light pink flared skirt."
+    },
+    {
+      "id": "pattern-this-2-color-crochet-basket-is-so-pretty-texture",
+      "title": "This 2-Color Crochet Basket Is So Pretty! 💜 Textured Storage Basket Tutorial",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NR-oyyQuKr0",
+      "videoId": "NR-oyyQuKr0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NR-oyyQuKr0/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "worsted",
+      "hookSize": "5.0 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 40,
+      "tags": [
+        "home-decor",
+        "bag",
+        "basket",
+        "home decor",
+        "textured crochet",
+        "storage",
+        "valentines",
+        "stpatricks"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-finished-crochet-basket-",
+          "label": "Finished Crochet Basket Introduction",
+          "seconds": 0
+        },
+        {
+          "id": "bm-25-materials-and-yarn",
+          "label": "Materials and Yarn",
+          "seconds": 25
+        },
+        {
+          "id": "bm-60-making-the-round-crochet",
+          "label": "Making the Round Crochet Base",
+          "seconds": 60
+        },
+        {
+          "id": "bm-180-starting-the-basket-side",
+          "label": "Starting the Basket Sides",
+          "seconds": 180
+        },
+        {
+          "id": "bm-270-creating-the-textured-cr",
+          "label": "Creating the Textured Crochet Stitch",
+          "seconds": 270
+        },
+        {
+          "id": "bm-390-changing-between-two-col",
+          "label": "Changing Between Two Colors",
+          "seconds": 390
+        },
+        {
+          "id": "bm-510-building-the-decorative-",
+          "label": "Building the Decorative Basket Rows",
+          "seconds": 510
+        },
+        {
+          "id": "bm-600-finishing-the-crochet-ba",
+          "label": "Finishing the Crochet Basket",
+          "seconds": 600
+        },
+        {
+          "id": "bm-640-final-result",
+          "label": "Final Result",
+          "seconds": 640
+        }
+      ],
+      "summary": "Create a charming two-color textured crochet storage basket featuring a round base and raised decorative stitches."
+    },
+    {
+      "id": "pattern-wow-this-crochet-bag-is-so-beautiful-easy-granny",
+      "title": "WOW! This Crochet Bag Is So Beautiful 😍 Easy Granny Square Pattern",
+      "creator": "Daily Crochet Patterns",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mWZvYiaqeoY",
+      "videoId": "mWZvYiaqeoY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mWZvYiaqeoY/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "worsted",
+      "hookSize": "4.5 mm",
+      "totalRows": 6,
+      "stitchesPerRow": 24,
+      "tags": [
+        "bag",
+        "granny square",
+        "accessories",
+        "handmade purse",
+        "motifs",
+        "valentines",
+        "wearables",
+        "granny-squares"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-beautiful-crochet-bag-pr",
+          "label": "Beautiful Crochet Bag Preview",
+          "seconds": 0
+        },
+        {
+          "id": "bm-20-materials-yarn",
+          "label": "Materials & Yarn",
+          "seconds": 20
+        },
+        {
+          "id": "bm-45-starting-the-crochet-mot",
+          "label": "Starting the Crochet Motif",
+          "seconds": 45
+        },
+        {
+          "id": "bm-120-creating-the-square-patt",
+          "label": "Creating the Square Pattern",
+          "seconds": 120
+        },
+        {
+          "id": "bm-240-working-the-crochet-text",
+          "label": "Working the Crochet Texture",
+          "seconds": 240
+        },
+        {
+          "id": "bm-360-continue-the-granny-squa",
+          "label": "Continue the Granny Square",
+          "seconds": 360
+        },
+        {
+          "id": "bm-480-joining-pattern-details",
+          "label": "Joining & Pattern Details",
+          "seconds": 480
+        },
+        {
+          "id": "bm-600-crochet-bag-motif-ideas",
+          "label": "Crochet Bag Motif Ideas",
+          "seconds": 600
+        },
+        {
+          "id": "bm-690-finishing-the-square",
+          "label": "Finishing the Square",
+          "seconds": 690
+        },
+        {
+          "id": "bm-780-final-look-bag-inspirati",
+          "label": "Final Look & Bag Inspiration",
+          "seconds": 780
+        }
+      ],
+      "summary": "Craft a gorgeous textured crochet bag using a classic and inspiring granny square motif pattern."
+    },
+    {
+      "id": "pattern-t-rex-crochet-pattern-baby-tyrannosaurus-amiguru",
+      "title": "T-Rex Crochet Pattern | Baby Tyrannosaurus Amigurumi — How It's Made",
+      "creator": "Forora Crochet",
+      "youtubeUrl": "https://www.youtube.com/watch?v=olA6fbw6_6s",
+      "videoId": "olA6fbw6_6s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/olA6fbw6_6s/maxresdefault.jpg",
+      "difficulty": "beginner",
+      "yarnWeight": "super-bulky",
+      "hookSize": "5.0 mm",
+      "totalRows": 25,
+      "stitchesPerRow": 18,
+      "tags": [
+        "amigurumi",
+        "dinosaurcrochet",
+        "toys",
+        "stuffed animal",
+        "beginner",
+        "thanksgiving",
+        "wearables",
+        "magic ring"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-t-rex-crochet-pattern",
+          "label": "T-Rex Crochet Pattern",
+          "seconds": 0
+        },
+        {
+          "id": "bm-30-meet-toby-the-t-rex",
+          "label": "Meet Toby the T-Rex",
+          "seconds": 30
+        },
+        {
+          "id": "bm-60-pattern-details",
+          "label": "Pattern details",
+          "seconds": 60
+        },
+        {
+          "id": "bm-90-how-it-comes-together",
+          "label": "How it comes together",
+          "seconds": 90
+        },
+        {
+          "id": "bm-120-toby-the-t-rex",
+          "label": "Toby the T-Rex",
+          "seconds": 120
+        },
+        {
+          "id": "bm-150-detail-the-toothy-grin",
+          "label": "Detail — the toothy grin",
+          "seconds": 150
+        },
+        {
+          "id": "bm-180-side-view",
+          "label": "Side view",
+          "seconds": 180
+        },
+        {
+          "id": "bm-210-back-view",
+          "label": "Back view",
+          "seconds": 210
+        },
+        {
+          "id": "bm-240-what-you-will-make",
+          "label": "What you will make",
+          "seconds": 240
+        },
+        {
+          "id": "bm-270-finished-size",
+          "label": "Finished size",
+          "seconds": 270
+        },
+        {
+          "id": "bm-300-finished-toby",
+          "label": "Finished! Toby",
+          "seconds": 300
+        },
+        {
+          "id": "bm-330-shop-forora-on-etsy",
+          "label": "Shop Forora on Etsy",
+          "seconds": 330
+        }
+      ],
+      "summary": "Stitch an adorable and low-sew baby Tyrannosaurus amigurumi toy using super bulky chenille yarn."
     }
   ]
 }
