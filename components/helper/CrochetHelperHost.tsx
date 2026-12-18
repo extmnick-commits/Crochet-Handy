@@ -133,8 +133,12 @@ export function CrochetHelperHost({
     if (surface !== 'main') return;
     const release = () => { helperSession.cancel(); void helperInference.dispose().catch(() => undefined); };
     const stateSubscription = AppState.addEventListener('change', (next) => { if (next !== 'active') release(); });
-    const memorySubscription = AppState.addEventListener('memoryWarning', release);
-    return () => { stateSubscription.remove(); memorySubscription.remove(); };
+    const memorySubscription =
+      Platform.OS === 'web' ? null : AppState.addEventListener('memoryWarning', release);
+    return () => {
+      stateSubscription.remove();
+      memorySubscription?.remove();
+    };
   }, [surface]);
   useEffect(() => {
     return () => { if (helperSession.snapshot().surface === surface) helperSession.close(surface); };
@@ -144,15 +148,23 @@ export function CrochetHelperHost({
   }, [key, surface]);
   useEffect(() => {
     if (!open) return;
-    const back = BackHandler.addEventListener('hardwareBackPress', () => {
-      if (keyboardOpen) { Keyboard.dismiss(); return true; }
-      helperSession.close(surface);
-      return true;
-    });
-    const escape = (event: KeyboardEvent) => { if (event.key === 'Escape') helperSession.close(surface); };
+    const back =
+      Platform.OS === 'web'
+        ? null
+        : BackHandler.addEventListener('hardwareBackPress', () => {
+            if (keyboardOpen) {
+              Keyboard.dismiss();
+              return true;
+            }
+            helperSession.close(surface);
+            return true;
+          });
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') helperSession.close(surface);
+    };
     if (Platform.OS === 'web' && typeof document !== 'undefined') document.addEventListener('keydown', escape);
     return () => {
-      back.remove();
+      back?.remove();
       if (Platform.OS === 'web' && typeof document !== 'undefined') document.removeEventListener('keydown', escape);
     };
   }, [keyboardOpen, open, surface]);

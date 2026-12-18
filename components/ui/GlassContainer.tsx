@@ -51,18 +51,30 @@ function useReduceTransparency(): boolean {
   const [enabled, setEnabled] = useState(false);
 
   useEffect(() => {
+    if (Platform.OS === 'web') return undefined;
+
+    const readTransparency =
+      typeof AccessibilityInfo.isReduceTransparencyEnabled === 'function'
+        ? AccessibilityInfo.isReduceTransparencyEnabled
+        : null;
+    if (!readTransparency) return undefined;
+
     let mounted = true;
-    AccessibilityInfo.isReduceTransparencyEnabled()
+    readTransparency()
       .then((value) => {
         if (mounted) setEnabled(value);
       })
       .catch(() => {
         if (mounted) setEnabled(false);
       });
-    const subscription = AccessibilityInfo.addEventListener('reduceTransparencyChanged', setEnabled);
+
+    const subscription =
+      typeof AccessibilityInfo.addEventListener === 'function'
+        ? AccessibilityInfo.addEventListener('reduceTransparencyChanged', setEnabled)
+        : null;
     return () => {
       mounted = false;
-      subscription.remove();
+      subscription?.remove?.();
     };
   }, []);
 

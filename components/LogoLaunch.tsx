@@ -75,12 +75,25 @@ export default function LogoLaunch({ active, onFinished, loop = false }: Props) 
 
   useEffect(() => {
     let live = true;
-    AccessibilityInfo.isReduceMotionEnabled()
-      .then(enabled => { if (live) setReduceMotion(enabled); })
-      .catch(() => { if (live) setReduceMotion(false); });
-    const motion = AccessibilityInfo.addEventListener('reduceMotionChanged', setReduceMotion);
-    const appState = AppState.addEventListener('change', state => setForeground(state === 'active'));
-    return () => { live = false; motion.remove(); appState.remove(); };
+    if (Platform.OS !== 'web' && typeof AccessibilityInfo.isReduceMotionEnabled === 'function') {
+      AccessibilityInfo.isReduceMotionEnabled()
+        .then((enabled) => {
+          if (live) setReduceMotion(enabled);
+        })
+        .catch(() => {
+          if (live) setReduceMotion(false);
+        });
+    }
+    const motion =
+      Platform.OS !== 'web' && typeof AccessibilityInfo.addEventListener === 'function'
+        ? AccessibilityInfo.addEventListener('reduceMotionChanged', setReduceMotion)
+        : null;
+    const appState = AppState.addEventListener('change', (state) => setForeground(state === 'active'));
+    return () => {
+      live = false;
+      motion?.remove?.();
+      appState.remove();
+    };
   }, []);
 
   useEffect(() => {
