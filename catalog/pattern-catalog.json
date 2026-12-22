@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T15:43:05.804Z",
+  "generatedAt": "2026-12-22T17:35:21.250Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -16007,6 +16007,118 @@
       ],
       "bookmarks": [],
       "summary": "Crochet a gorgeous dimensional flower granny square, perfect for handmade bags and blankets."
+    },
+    {
+      "id": "pattern-this-chunky-crochet-basket-is-stunning-matching-",
+      "title": "This Chunky Crochet Basket Is Stunning! 😍 Matching Coaster Included!",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2_WzOLIof2w",
+      "videoId": "2_WzOLIof2w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2_WzOLIof2w/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "bulky",
+      "hookSize": "9mm",
+      "totalRows": 15,
+      "stitchesPerRow": 30,
+      "tags": [
+        "basket",
+        "home decor",
+        "coasters",
+        "chunky crochet",
+        "storage",
+        "valentines",
+        "halloween",
+        "wearables"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-finished-crochet-basket-",
+          "label": "Finished Crochet Basket and Coaster Preview",
+          "seconds": 0
+        },
+        {
+          "id": "bm-30-yarn-and-materials",
+          "label": "Yarn and Materials",
+          "seconds": 30
+        },
+        {
+          "id": "bm-60-starting-the-crochet-bas",
+          "label": "Starting the Crochet Base",
+          "seconds": 60
+        },
+        {
+          "id": "bm-135-creating-the-chunky-brai",
+          "label": "Creating the Chunky Braided Texture",
+          "seconds": 135
+        },
+        {
+          "id": "bm-240-building-the-basket-wall",
+          "label": "Building the Basket Walls",
+          "seconds": 240
+        },
+        {
+          "id": "bm-345-shaping-and-finishing-th",
+          "label": "Shaping and Finishing the Basket",
+          "seconds": 345
+        },
+        {
+          "id": "bm-405-making-the-matching-croc",
+          "label": "Making the Matching Crochet Coaster",
+          "seconds": 405
+        },
+        {
+          "id": "bm-480-final-details-and-finish",
+          "label": "Final Details and Finished Set",
+          "seconds": 480
+        }
+      ],
+      "summary": "Create a stunning chunky crochet basket with a gorgeous braided texture and a matching coaster."
+    },
+    {
+      "id": "pattern-mini-granny-stitch-c2c-blanket-easy-step-by-step",
+      "title": "Mini Granny Stitch C2C Blanket: Easy Step by Step",
+      "creator": "Emma C Makes",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qJmK_tlxzrU",
+      "videoId": "qJmK_tlxzrU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/qJmK_tlxzrU/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "dk",
+      "hookSize": "4.5mm",
+      "totalRows": 50,
+      "stitchesPerRow": 50,
+      "tags": [
+        "blanket",
+        "corner to corner",
+        "granny stitch",
+        "c2c",
+        "colorwork",
+        "wearables",
+        "blankets",
+        "granny-squares"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-intro-tools-materials",
+          "label": "Intro, Tools & Materials",
+          "seconds": 0
+        },
+        {
+          "id": "bm-62-increasing",
+          "label": "Increasing",
+          "seconds": 62
+        },
+        {
+          "id": "bm-412-decreasing",
+          "label": "Decreasing",
+          "seconds": 412
+        },
+        {
+          "id": "bm-643-changing-colour",
+          "label": "Changing Colour",
+          "seconds": 643
+        }
+      ],
+      "summary": "Learn how to crochet a corner-to-corner blanket using the mini granny stitch with step-by-step instructions."
     }
   ]
 }
