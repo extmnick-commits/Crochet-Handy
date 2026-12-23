@@ -17013,6 +17013,44 @@ export const SEED_PATTERNS: SeedPattern[] = [
       { id: 'bm-643-changing-colour', label: 'Changing Colour', seconds: 643 },
     ],
   },
+  {
+    id: 'pattern-forget-ordinary-crochet-blanket-patterns-try-thi',
+    videoId: 'tWQd9iTb9Dw',
+    youtubeUrl: 'https://www.youtube.com/watch?v=tWQd9iTb9Dw',
+    thumbnailUrl: 'https://i.ytimg.com/vi/tWQd9iTb9Dw/maxresdefault.jpg',
+    title: 'Forget Ordinary Crochet Blanket Patterns: Try This Easy NEW Stitch for Beginners!',
+    author: 'Massive Crochet',
+    difficulty: 'beginner',
+    estimatedTimeMinutes: 180,
+    description: 'Discover a brand new, super easy crochet stitch that is an absolute delight to make, even for beginners. It creates a stunning texture and is ideal for crafting cozy baby blankets, scarves, bags, hats, and sweaters. Follow along with this tutorial to learn the unique stitch and make your next crochet project stand out.',
+    summary: 'Try this brand new, super easy crochet stitch for beginners! Perfect for cozy baby blankets, scarves, and bags.',
+    materials: [
+      { name: 'Sensy Softee Baby Yarn', weight: 'dk', yardage: '300' },
+    ],
+    tools: [
+      { type: 'crochet hook', size: '4.5 mm' },
+    ],
+    keyStitches: [
+      'chain',
+      'single crochet',
+      'double crochet',
+    ],
+    yarnWeight: 'dk',
+    hookSize: '4.5 mm',
+    totalRows: 50,
+    stitchesPerRow: 100,
+    tags: [
+      'blankets',
+      'blanket',
+      'scarf',
+      'bag',
+      'beginner',
+      'crochet stitch',
+      'baby blanket',
+      'winter',
+    ],
+    bookmarks: [],
+  },
 ];
 // <seed-patterns-end>
 
