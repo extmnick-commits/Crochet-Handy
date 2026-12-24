@@ -17051,6 +17051,44 @@ export const SEED_PATTERNS: SeedPattern[] = [
     ],
     bookmarks: [],
   },
+  {
+    id: 'pattern-tunisian-crochet-blanket-beautiful-two-color-zig',
+    videoId: 'UC1238-nZN4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=UC1238-nZN4',
+    thumbnailUrl: 'https://i.ytimg.com/vi/UC1238-nZN4/maxresdefault.jpg',
+    title: 'Tunisian Crochet Blanket | Beautiful Two-Color Zigzag Stitch | Step-by-Step Crochet Tutorial',
+    author: 'Marifu6a',
+    difficulty: 'intermediate',
+    estimatedTimeMinutes: 360,
+    description: 'Learn how to crochet a beautiful blue and white Tunisian crochet blanket with a step-by-step video tutorial. This stunning handmade blanket features a two-color zigzag stitch pattern, rich textured design, and soft chenille-style yarn. Perfect for baby blankets, sofa throws, and modern home decor.',
+    summary: 'Create a cozy two-color Tunisian crochet blanket featuring a stunning zigzag textured stitch pattern.',
+    materials: [
+      { name: 'Chenille Yarn (Royal Blue)', weight: 'bulky', yardage: '800' },
+      { name: 'Chenille Yarn (White)', weight: 'bulky', yardage: '800' },
+    ],
+    tools: [
+      { type: 'Tunisian crochet hook', size: '6.5 mm' },
+    ],
+    keyStitches: [
+      'tunisian simple stitch',
+      'zigzag stitch',
+    ],
+    yarnWeight: 'bulky',
+    hookSize: '6.5 mm',
+    totalRows: 100,
+    stitchesPerRow: 120,
+    tags: [
+      'blankets',
+      'blanket',
+      'tunisian crochet',
+      'zigzag stitch',
+      'home decor',
+      'baby blanket',
+      'chenille yarn',
+      'winter',
+    ],
+    bookmarks: [],
+  },
 ];
 // <seed-patterns-end>
 
