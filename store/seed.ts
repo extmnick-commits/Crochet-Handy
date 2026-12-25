@@ -17089,6 +17089,51 @@ export const SEED_PATTERNS: SeedPattern[] = [
     ],
     bookmarks: [],
   },
+  {
+    id: 'pattern-want-a-cute-holiday-coaster-crochet-christmas-co',
+    videoId: '-dvpjYbirhU',
+    youtubeUrl: 'https://www.youtube.com/watch?v=-dvpjYbirhU',
+    thumbnailUrl: 'https://i.ytimg.com/vi/-dvpjYbirhU/maxresdefault.jpg',
+    title: 'Want a Cute Holiday Coaster? Crochet Christmas Coaster in Minutes! 🎄',
+    author: 'Knitting Geeks',
+    difficulty: 'easy',
+    estimatedTimeMinutes: 30,
+    description: 'Make a beautiful red and white Crochet Christmas Coaster with this quick and easy crochet tutorial! This handmade round coaster features a two-color pattern created by switching between white and red yarn, perfect for holiday home decor, coffee tables, and DIY gifts.',
+    summary: 'Stitch a festive red and white crochet Christmas coaster in minutes with this quick and easy step-by-step tutorial.',
+    materials: [
+      { name: 'Red Cotton Yarn', weight: 'worsted', yardage: '20' },
+      { name: 'White Cotton Yarn', weight: 'worsted', yardage: '20' },
+    ],
+    tools: [
+      { type: 'Crochet Hook', size: '4.5 mm' },
+    ],
+    keyStitches: [
+      'single crochet',
+      'double crochet',
+      'slip stitch',
+    ],
+    yarnWeight: 'worsted',
+    hookSize: '4.5 mm',
+    totalRows: 6,
+    stitchesPerRow: 24,
+    tags: [
+      'coasters',
+      'coaster',
+      'christmas',
+      'home decor',
+      'quick project',
+      'double crochet',
+      'beginner friendly',
+      'valentines',
+    ],
+    bookmarks: [
+      { id: 'bm-0-getting-started-with-you', label: 'Getting Started with Your Tea Coaster', seconds: 0 },
+      { id: 'bm-84-mastering-the-foundation', label: 'Mastering the Foundation Rounds', seconds: 84 },
+      { id: 'bm-187-introducing-the-second-c', label: 'Introducing the Second Color', seconds: 187 },
+      { id: 'bm-322-continuing-the-pattern-r', label: 'Continuing the Pattern Rounds', seconds: 322 },
+      { id: 'bm-433-creating-the-decorative-', label: 'Creating the Decorative Border', seconds: 433 },
+    ],
+  },
 ];
 // <seed-patterns-end>
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T17:17:56.663Z",
+  "generatedAt": "2026-12-25T17:16:15.532Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -16169,6 +16169,57 @@
       ],
       "bookmarks": [],
       "summary": "Create a cozy two-color Tunisian crochet blanket featuring a stunning zigzag textured stitch pattern."
+    },
+    {
+      "id": "pattern-want-a-cute-holiday-coaster-crochet-christmas-co",
+      "title": "Want a Cute Holiday Coaster? Crochet Christmas Coaster in Minutes! 🎄",
+      "creator": "Knitting Geeks",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-dvpjYbirhU",
+      "videoId": "-dvpjYbirhU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-dvpjYbirhU/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "worsted",
+      "hookSize": "4.5 mm",
+      "totalRows": 6,
+      "stitchesPerRow": 24,
+      "tags": [
+        "coasters",
+        "coaster",
+        "christmas",
+        "home decor",
+        "quick project",
+        "double crochet",
+        "beginner friendly",
+        "valentines"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-getting-started-with-you",
+          "label": "Getting Started with Your Tea Coaster",
+          "seconds": 0
+        },
+        {
+          "id": "bm-84-mastering-the-foundation",
+          "label": "Mastering the Foundation Rounds",
+          "seconds": 84
+        },
+        {
+          "id": "bm-187-introducing-the-second-c",
+          "label": "Introducing the Second Color",
+          "seconds": 187
+        },
+        {
+          "id": "bm-322-continuing-the-pattern-r",
+          "label": "Continuing the Pattern Rounds",
+          "seconds": 322
+        },
+        {
+          "id": "bm-433-creating-the-decorative-",
+          "label": "Creating the Decorative Border",
+          "seconds": 433
+        }
+      ],
+      "summary": "Stitch a festive red and white crochet Christmas coaster in minutes with this quick and easy step-by-step tutorial."
     }
   ]
 }
