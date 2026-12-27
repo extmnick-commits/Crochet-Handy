@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T16:27:32.975Z",
+  "generatedAt": "2026-12-27T16:59:23.076Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -16340,6 +16340,147 @@
       ],
       "bookmarks": [],
       "summary": "Learn how to expertly sew on ears and a tail, and securely attach the head to complete your adorable foxie amigurumi plush."
+    },
+    {
+      "id": "pattern-easy-crochet-baby-booties-step-by-step-tutorial-",
+      "title": "Easy Crochet Baby Booties 🧶💗 | Step-by-Step Tutorial for Beginners",
+      "creator": "Artist for youu",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tVI5C14xYuA",
+      "videoId": "tVI5C14xYuA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tVI5C14xYuA/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "dk",
+      "hookSize": "3.5 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 24,
+      "tags": [
+        "booties",
+        "baby",
+        "gifts",
+        "wearables",
+        "double crochet",
+        "easy",
+        "socks",
+        "chain"
+      ],
+      "bookmarks": [],
+      "summary": "Create adorable, handmade pink baby booties with this easy, voice-free step-by-step tutorial."
+    },
+    {
+      "id": "pattern-the-easiest-white-crochet-beanie-you-ll-make-thi",
+      "title": "The Easiest White Crochet Beanie You’ll Make This Winter",
+      "creator": "Meetup Crochet",
+      "youtubeUrl": "https://www.youtube.com/watch?v=r6_xuj-I-Mk",
+      "videoId": "r6_xuj-I-Mk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/r6_xuj-I-Mk/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "fingering",
+      "hookSize": "4 mm",
+      "totalRows": 40,
+      "stitchesPerRow": 50,
+      "tags": [
+        "beanie",
+        "winter",
+        "wearables",
+        "hat",
+        "easy",
+        "single crochet",
+        "valentines",
+        "beanies"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-intro-materials",
+          "label": "Intro & Materials",
+          "seconds": 0
+        },
+        {
+          "id": "bm-22-materials-you-ll-need",
+          "label": "Materials You’ll Need",
+          "seconds": 22
+        },
+        {
+          "id": "bm-27-abbreviations",
+          "label": "Abbreviations",
+          "seconds": 27
+        },
+        {
+          "id": "bm-34-crochet-the-beanie",
+          "label": "Crochet the Beanie",
+          "seconds": 34
+        },
+        {
+          "id": "bm-202-measurement",
+          "label": "Measurement",
+          "seconds": 202
+        },
+        {
+          "id": "bm-229-seam-together",
+          "label": "Seam Together",
+          "seconds": 229
+        },
+        {
+          "id": "bm-345-shaping-the-crown",
+          "label": "Shaping the Crown",
+          "seconds": 345
+        },
+        {
+          "id": "bm-450-weaving-in-ends",
+          "label": "Weaving in Ends",
+          "seconds": 450
+        }
+      ],
+      "summary": "Stitch a cozy, classic white beanie in this relaxing step-by-step winter crochet tutorial."
+    },
+    {
+      "id": "pattern-foxie-pals-crochet-tutorial-attaching-the-front-",
+      "title": "Foxie Pals Crochet Tutorial | Attaching the Front Paws to the Body #crochet #amigurumi",
+      "creator": "Trang Luu | Crochet & Amigurumi",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4ZH9Ntuz22M",
+      "videoId": "4ZH9Ntuz22M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4ZH9Ntuz22M/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "bulky",
+      "hookSize": "4.5 mm",
+      "totalRows": 5,
+      "stitchesPerRow": 12,
+      "tags": [
+        "amigurumi",
+        "fox",
+        "toys",
+        "assembly",
+        "intermediate",
+        "easter",
+        "single crochet",
+        "slip stitch"
+      ],
+      "bookmarks": [],
+      "summary": "Learn how to expertly attach the front paws to your Foxie Pal amigurumi body."
+    },
+    {
+      "id": "pattern-foxie-pals-crochet-tutorial-crochet-the-back-paw",
+      "title": "Foxie Pals Crochet Tutorial | Crochet the back paws #crochet #amigurumi",
+      "creator": "Trang Luu | Crochet & Amigurumi",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BHLD10kGRLU",
+      "videoId": "BHLD10kGRLU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BHLD10kGRLU/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "bulky",
+      "hookSize": "4.5 mm",
+      "totalRows": 8,
+      "stitchesPerRow": 10,
+      "tags": [
+        "amigurumi",
+        "fox",
+        "toys",
+        "intermediate",
+        "magic ring",
+        "single crochet",
+        "increase",
+        "decrease"
+      ],
+      "bookmarks": [],
+      "summary": "Crochet cute back paws for your Foxie Pal amigurumi toy in this easy-to-follow guide."
     }
   ]
 }
