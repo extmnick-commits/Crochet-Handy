@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T20:51:35.207Z",
+  "generatedAt": "2026-12-29T18:03:32.621Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -16673,6 +16673,177 @@
         }
       ],
       "summary": "Crochet adorable boutique-style flower slippers starting from just two simple balls of gray and yellow yarn."
+    },
+    {
+      "id": "pattern-crochet-flower-basket-beautiful-3d-textured-stit",
+      "title": "Crochet Flower Basket 🌿 Beautiful 3D Textured Stitch & Storage Basket Tutorial",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EWqWbnZ6SoM",
+      "videoId": "EWqWbnZ6SoM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EWqWbnZ6SoM/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "aran",
+      "hookSize": "5.0 mm",
+      "totalRows": 25,
+      "stitchesPerRow": 30,
+      "tags": [
+        "home-decor",
+        "basket",
+        "storage basket",
+        "3d crochet",
+        "textured crochet",
+        "handmade home decor",
+        "flower",
+        "valentines"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-finished-crochet-basket-",
+          "label": "Finished Crochet Basket Preview",
+          "seconds": 0
+        },
+        {
+          "id": "bm-30-starting-the-flower-moti",
+          "label": "Starting the Flower Motif",
+          "seconds": 30
+        },
+        {
+          "id": "bm-90-creating-the-raised-flow",
+          "label": "Creating the Raised Flower Stitches",
+          "seconds": 90
+        },
+        {
+          "id": "bm-180-building-the-circular-cr",
+          "label": "Building the Circular Crochet Design",
+          "seconds": 180
+        },
+        {
+          "id": "bm-270-adding-the-contrasting-c",
+          "label": "Adding the Contrasting Cream Yarn",
+          "seconds": 270
+        },
+        {
+          "id": "bm-360-creating-the-textured-ba",
+          "label": "Creating the Textured Basket Pattern",
+          "seconds": 360
+        },
+        {
+          "id": "bm-450-working-the-decorative-b",
+          "label": "Working the Decorative Basket Edges",
+          "seconds": 450
+        },
+        {
+          "id": "bm-525-finishing-the-upper-bord",
+          "label": "Finishing the Upper Border",
+          "seconds": 525
+        },
+        {
+          "id": "bm-570-final-crochet-basket-rev",
+          "label": "Final Crochet Basket Reveal",
+          "seconds": 570
+        }
+      ],
+      "summary": "Create a stunning two-color crochet flower basket featuring raised 3D textures for practical home storage."
+    },
+    {
+      "id": "pattern-crochet-granny-square-bucket-hat-tutorial-6-squa",
+      "title": "Crochet Granny Square Bucket Hat Tutorial | 6-Square Fluffy Winter Hat for Beginners",
+      "creator": "anxin_crochet",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OYdUEaGGK2o",
+      "videoId": "OYdUEaGGK2o",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OYdUEaGGK2o/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "bulky",
+      "hookSize": "6.0 mm",
+      "totalRows": 5,
+      "stitchesPerRow": 12,
+      "tags": [
+        "wearables",
+        "bucket hat",
+        "granny square",
+        "winter",
+        "beginner",
+        "valentines",
+        "granny-squares",
+        "beanies"
+      ],
+      "bookmarks": [],
+      "summary": "Make a cozy and stylish winter bucket hat using just six fluffy granny squares joined together."
+    },
+    {
+      "id": "pattern-tunisian-crochet-blanket-beautiful-two-color-3d-",
+      "title": "Tunisian Crochet Blanket | Beautiful Two-Color 3D Textured Stitch | Step-by-Step Tutorial",
+      "creator": "Marifu6a",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8LiA1brGlmc",
+      "videoId": "8LiA1brGlmc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8LiA1brGlmc/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "worsted",
+      "hookSize": "6.5 mm",
+      "totalRows": 60,
+      "stitchesPerRow": 50,
+      "tags": [
+        "blanket",
+        "tunisian crochet",
+        "christmas",
+        "3d crochet",
+        "textured crochet",
+        "winter",
+        "blankets",
+        "home-decor"
+      ],
+      "bookmarks": [],
+      "summary": "Stitch a stunning two-color Tunisian crochet blanket featuring festive 3D raised V-shaped textures."
+    },
+    {
+      "id": "pattern-beautiful-flower-coaster-how-to-make-flower-coas",
+      "title": "Beautiful Flower Coaster🌺| How to make Flower Coaster for beginners|💐 Kishori Crochet 🎀",
+      "creator": "Kishori Crochet",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Uiko831pXeo",
+      "videoId": "Uiko831pXeo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Uiko831pXeo/maxresdefault.jpg",
+      "difficulty": "beginner",
+      "yarnWeight": "dk",
+      "hookSize": "4.0 mm",
+      "totalRows": 3,
+      "stitchesPerRow": 20,
+      "tags": [
+        "coaster",
+        "flower",
+        "home decor",
+        "beginner",
+        "easy crochet",
+        "valentines",
+        "coasters",
+        "home-decor"
+      ],
+      "bookmarks": [],
+      "summary": "Brighten your coffee table with quick, colorful handmade crochet flower coasters for beginners."
+    },
+    {
+      "id": "pattern-how-to-crochet-bill-kaulitz-tokio-hotel-part-1-h",
+      "title": "How to Crochet Bill Kaulitz (Tokio Hotel) - Part 1: Head Base | On-Screen Pattern 🖤✨",
+      "creator": "Arty Kiddies",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0B9LgddYpEg",
+      "videoId": "0B9LgddYpEg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0B9LgddYpEg/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "sport",
+      "hookSize": "2.5 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 24,
+      "tags": [
+        "amigurumi",
+        "doll",
+        "tokio hotel",
+        "bill kaulitz",
+        "crochetdoll",
+        "magic ring",
+        "sc",
+        "inc"
+      ],
+      "bookmarks": [],
+      "summary": "Start crafting an iconic Bill Kaulitz amigurumi doll with this detailed head base tutorial."
     }
   ]
 }
