@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T18:03:32.621Z",
+  "generatedAt": "2026-12-30T21:11:35.367Z",
   "patterns": [
     {
       "id": "pattern-you-won-t-believe-how-easy-this-elegant-crochet-",
@@ -16844,6 +16844,133 @@
       ],
       "bookmarks": [],
       "summary": "Start crafting an iconic Bill Kaulitz amigurumi doll with this detailed head base tutorial."
+    },
+    {
+      "id": "pattern-crochet-flower-granny-square-basket-beautiful-us",
+      "title": "Crochet Flower Granny Square Basket! ❤️ Beautiful & Useful Crochet Project",
+      "creator": "Knitting Love 💗",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Vc_IMHRNhDE",
+      "videoId": "Vc_IMHRNhDE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vc_IMHRNhDE/maxresdefault.jpg",
+      "difficulty": "easy",
+      "yarnWeight": "worsted",
+      "hookSize": "5.0 mm",
+      "totalRows": 15,
+      "stitchesPerRow": 20,
+      "tags": [
+        "home-decor",
+        "basket",
+        "granny square",
+        "crochet flower",
+        "home decor",
+        "storage",
+        "easy crochet",
+        "valentines"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-0-finished-crochet-basket-",
+          "label": "Finished Crochet Basket Preview",
+          "seconds": 0
+        },
+        {
+          "id": "bm-30-yarn-and-materials",
+          "label": "Yarn and Materials",
+          "seconds": 30
+        },
+        {
+          "id": "bm-75-starting-the-flower-moti",
+          "label": "Starting the Flower Motif",
+          "seconds": 75
+        },
+        {
+          "id": "bm-180-creating-the-red-flower",
+          "label": "Creating the Red Flower",
+          "seconds": 180
+        },
+        {
+          "id": "bm-300-working-the-white-square",
+          "label": "Working the White Square",
+          "seconds": 300
+        },
+        {
+          "id": "bm-420-joining-and-border-detai",
+          "label": "Joining and Border Details",
+          "seconds": 420
+        },
+        {
+          "id": "bm-540-building-the-basket-shap",
+          "label": "Building the Basket Shape",
+          "seconds": 540
+        },
+        {
+          "id": "bm-630-final-touches",
+          "label": "Final Touches",
+          "seconds": 630
+        },
+        {
+          "id": "bm-690-finished-crochet-basket",
+          "label": "Finished Crochet Basket",
+          "seconds": 690
+        }
+      ],
+      "summary": "Create a stunning red and white floral granny square basket, perfect for stylish home decor and practical yarn storage."
+    },
+    {
+      "id": "pattern-how-to-sew-a-kissy-mouth-on-a-crochet-plushie-st",
+      "title": "How to Sew a Kissy Mouth on a Crochet Plushie - Step by Step Tutorial - Crojo Modification (Ch 1)",
+      "creator": "Woven Tales Designs",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fWfhAMOgpOk",
+      "videoId": "fWfhAMOgpOk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fWfhAMOgpOk/maxresdefault.jpg",
+      "difficulty": "intermediate",
+      "yarnWeight": "sport",
+      "hookSize": "3.5 mm",
+      "totalRows": 1,
+      "stitchesPerRow": 1,
+      "tags": [
+        "amigurumi",
+        "plushie",
+        "modification",
+        "monkey",
+        "sewing",
+        "intermediate",
+        "valentines",
+        "wearables"
+      ],
+      "bookmarks": [
+        {
+          "id": "bm-1763-mark",
+          "label": "mark:",
+          "seconds": 1763
+        }
+      ],
+      "summary": "Learn a simple sewing technique to modify your crochet plushies with an adorable 'kissy face' puckered expression."
+    },
+    {
+      "id": "pattern-christmas-crochet-coaster-for-kitchen-decor-step",
+      "title": "🎄 Christmas Crochet coaster!🎄 for Kitchen Decor | Step-by-Step Tutorial",
+      "creator": "Crochet Made Simple with Nina",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0tSfTVJA6i4",
+      "videoId": "0tSfTVJA6i4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0tSfTVJA6i4/maxresdefault.jpg",
+      "difficulty": "beginner",
+      "yarnWeight": "worsted",
+      "hookSize": "4.5 mm",
+      "totalRows": 5,
+      "stitchesPerRow": 24,
+      "tags": [
+        "coasters",
+        "christmas",
+        "coaster",
+        "kitchen decor",
+        "holiday crochet",
+        "easy crochet",
+        "home decor",
+        "winter"
+      ],
+      "bookmarks": [],
+      "summary": "Add a cozy, festive handmade touch to your kitchen with this easy and charming Christmas crochet coaster."
     }
   ]
 }
